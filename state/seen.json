@@ -383,6 +383,12 @@
   "skip": null,
   "url_key": "cca360bc01271954"
  },
+ "affitor|software engineer intern": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: intern",
+  "url_key": "e783913505e74a16"
+ },
  "agiloft|enterprise account executive southeast": {
   "first_seen": "2026-11-26",
   "score": null,
@@ -1031,6 +1037,12 @@
   "skip": "title: not a target role",
   "url_key": "49724c039a7a3540"
  },
+ "anthropic|customer marketing manager enterprise tech": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "ee6714e2414785fa"
+ },
  "anthropic|customer program manager executive briefings": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -1499,6 +1511,12 @@
   "skip": "title: sales",
   "url_key": "e2170cacbed3af6d"
  },
+ "anthropic|enterprise account executive financial services cee": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: account exec",
+  "url_key": "e51919b715ae3dbf"
+ },
  "anthropic|enterprise account executive fsi": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -1528,6 +1546,12 @@
   "score": null,
   "skip": "title: account exec",
   "url_key": "31c8486dfe4cd307"
+ },
+ "anthropic|enterprise account executive pharma healthcare life science": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: account exec",
+  "url_key": "884ba559cf16fc61"
  },
  "anthropic|enterprise account executive pharmaceuticals life sciences": {
   "first_seen": "2026-11-23",
@@ -1648,6 +1672,12 @@
   "score": null,
   "skip": "title: head of",
   "url_key": "3d361224a95c267b"
+ },
+ "anthropic|google cloud gtm partnerships lead": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "ad4a08a6d8939b70"
  },
  "anthropic|growth account executive ai native": {
   "first_seen": "2026-11-23",
@@ -2177,6 +2207,12 @@
   "skip": "title: manager",
   "url_key": "ec5674c779db8772"
  },
+ "anthropic|partner account manager dach": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "4dc7a4030a246603"
+ },
  "anthropic|partner account manager france": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -2236,6 +2272,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "71c1e0846e91d964"
+ },
+ "anthropic|partnership strategy operations reseller partnerships": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "a12c8375c6ce815f"
  },
  "anthropic|partnerships enablement specialist japan": {
   "first_seen": "2026-11-23",
@@ -2903,6 +2945,12 @@
   "skip": "title: not a target role",
   "url_key": "499393c247919ccf"
  },
+ "anthropic|senior analyst travel expense": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "56e2acb5dfdfd105"
+ },
  "anthropic|senior data center capacity delivery manager": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -3058,6 +3106,12 @@
   "score": 78,
   "skip": null,
   "url_key": "07241cf644382ae9"
+ },
+ "anthropic|staff forward deployed engineer life sciences": {
+  "first_seen": "2026-12-01",
+  "score": 78,
+  "skip": null,
+  "url_key": "1c563a2d05a189a5"
  },
  "anthropic|staff fullstack software engineer safeguards engineering": {
   "first_seen": "2026-11-23",
@@ -3659,6 +3713,12 @@
   "skip": "title: not a target role",
   "url_key": "36abc7bf90de826b"
  },
+ "anthropic|strategy operations lead marketplace and tech partnerships": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "4acd8b35f309ef17"
+ },
  "anthropic|strategy operations office of the cco": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -3994,6 +4054,12 @@
   "score": null,
   "skip": "title: manager",
   "url_key": "0579f1bbe9982784"
+ },
+ "attain partners|salesforce project manager": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "d59fe737e2ec2d8d"
  },
  "attentive|senior software engineer data platform": {
   "first_seen": "2026-11-25",
@@ -4763,6 +4829,12 @@
   "skip": "title: manager",
   "url_key": "0743ba5cd0b83c04"
  },
+ "bit complete|engineering manager senior backend senior full stack senior frontend intermediate frontend": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "ee042abe47bb5e5b"
+ },
  "bitwarden|senior customer marketing manager": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -4835,11 +4907,23 @@
   "skip": "title: android",
   "url_key": "2614eadf4628d185"
  },
+ "breakfast studio|senior software engineer": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "seniority: asks for 7+ years",
+  "url_key": "733e2f213fd915bb"
+ },
  "bright vision technologies|senior azure engineer": {
   "first_seen": "2026-11-25",
   "score": null,
   "skip": "title: not a target role",
   "url_key": "70b9b56bf4f7c7ad"
+ },
+ "brokurz|founding engineer": {
+  "first_seen": "2026-12-01",
+  "score": 57,
+  "skip": null,
+  "url_key": "780b616c4e138d8f"
  },
  "browserstack|people manager sales development": {
   "first_seen": "2026-11-24",
@@ -5207,6 +5291,12 @@
   "skip": null,
   "url_key": "45ebd0f9f191ba87"
  },
+ "chainguard|sr lead developer education engagement": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "3b61c03c11593022"
+ },
  "chainsecurity|blockchain security engineer": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -5278,6 +5368,12 @@
   "score": null,
   "skip": "title: sales",
   "url_key": "d6665b6738484979"
+ },
+ "clay|claydr manager": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "e5293baadf8d3081"
  },
  "clay|cx enablement": {
   "first_seen": "2026-11-23",
@@ -5590,6 +5686,12 @@
   "score": null,
   "skip": "title: recruit",
   "url_key": "68f71a28b580cd9d"
+ },
+ "clearwatt|product engineer": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "location: remote outside the US (London, UK / ONSITE (in person, not remote))",
+  "url_key": "6f8380f928ad12d5"
  },
  "clever|account executive private international schools": {
   "first_seen": "2026-11-23",
@@ -6455,6 +6557,12 @@
   "skip": "title: not a target role",
   "url_key": "8f59510c1458c148"
  },
+ "cohere|talent partner g a": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "1d8b0d19e49d0e3f"
+ },
  "cohere|talent partner tech": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -6863,6 +6971,12 @@
   "skip": "location: Toronto, Canada",
   "url_key": "e8b64d6acf447b04"
  },
+ "coursera|senior solutions engineer london": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "eadbb1c42bba1333"
+ },
  "coursera|staff product manager": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -7006,6 +7120,12 @@
   "score": null,
   "skip": "title: architect",
   "url_key": "428fea946e8c2dbf"
+ },
+ "databricks|named enterprise account executive": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: account exec",
+  "url_key": "036b427f259ebe65"
  },
  "databricks|sr technology partner director product partnerships": {
   "first_seen": "2026-11-23",
@@ -7174,6 +7294,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "d70cb890d954fef3"
+ },
+ "datadog|customer success associate latam": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "0696ab42b76d3a1a"
  },
  "datadog|customer success manager": {
   "first_seen": "2026-11-23",
@@ -8603,6 +8729,54 @@
   "skip": "title: staff software",
   "url_key": "7da4ceebebadc1e7"
  },
+ "datavant|client partner life sciences": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "34f18f2960bf5448"
+ },
+ "datavant|cpc processor customer support i": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "3175dc407c2d8257"
+ },
+ "datavant|cpc processor i customer support": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "d00b25cabfaa6795"
+ },
+ "datavant|health information specialist i temp": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "d5b182badb59d499"
+ },
+ "datavant|inpatient audit specialist ft 2 500 sign on bonus": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "89bf2a5ef10d9a3a"
+ },
+ "datavant|outpatient audit specialist prn 1 000 sign on bonus": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "90551a1f9f827014"
+ },
+ "datavant|outpatient coding consultant ft 1 500 sign on bonus": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "fb8a84152f3cf4e5"
+ },
+ "datavant|sr application security architect fedramp": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: architect",
+  "url_key": "4c472bc29337c4d5"
+ },
  "decagon|agent deployment engineer": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -9160,6 +9334,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "c48d46a0f2d86bf0"
+ },
+ "dexa|lead hardware engineer uas drones": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: hardware",
+  "url_key": "01fb4270ad531e42"
  },
  "digital united|qa analyst": {
   "first_seen": "2026-11-25",
@@ -10577,6 +10757,12 @@
   "skip": "title: sales",
   "url_key": "fc1e5a59b795d736"
  },
+ "enthought|senior infrastructure engineer": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "8c7756ab34b61d2a"
+ },
  "envoy global|immigration case manager canada": {
   "first_seen": "2026-11-30",
   "score": null,
@@ -10660,6 +10846,12 @@
   "score": null,
   "skip": "title: manager",
   "url_key": "6dee2f498ab6350b"
+ },
+ "everpure|pipeline account executive commercial northwest france": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: account exec",
+  "url_key": "436e4abb3dcd8c48"
  },
  "everpure|regional msp partner manager emea south": {
   "first_seen": "2026-11-23",
@@ -10769,6 +10961,12 @@
   "skip": "title: mobile",
   "url_key": "a587d27d07d900f6"
  },
+ "fivetran|sales engineer enterprise": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: sales",
+  "url_key": "2b50abdb2d21af60"
+ },
  "fleetio|senior software engineer growth": {
   "first_seen": "2026-11-23",
   "score": 35,
@@ -10846,6 +11044,12 @@
   "score": null,
   "skip": "title: designer",
   "url_key": "c22701dd58a445cd"
+ },
+ "furnace direct|automation engineer": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "209b30427fe6df3f"
  },
  "furtim modus|hiring java developer": {
   "first_seen": "2026-11-23",
@@ -11765,6 +11969,12 @@
   "skip": "title: not a target role",
   "url_key": "fc33fa12abab2419"
  },
+ "grist labs|software engineer": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "pay: tops out at $120K",
+  "url_key": "234a1f3dfa4cdd39"
+ },
  "guidehouse|training isd senior consultant": {
   "first_seen": "2026-11-25",
   "score": null,
@@ -11890,6 +12100,12 @@
   "score": null,
   "skip": "title: manager",
   "url_key": "1375506ea2af65f0"
+ },
+ "harvey|business recruiter": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: recruit",
+  "url_key": "ed37354ffa694dfc"
  },
  "harvey|business recruiter gtm": {
   "first_seen": "2026-11-23",
@@ -13865,6 +14081,12 @@
   "skip": "title: staff software",
   "url_key": "cb954853d86f9c94"
  },
+ "instacart|senior machine learning engineer ii marketing": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "99bbe9deca5a9a39"
+ },
  "instructure|builder instructure foundry": {
   "first_seen": "2026-11-30",
   "score": null,
@@ -14897,6 +15119,12 @@
   "skip": "location: remote outside the US (Remote (Toronto))",
   "url_key": "895300d054960cd1"
  },
+ "lsaweb|international audio video remote mandarin cantonese interpreter": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: intern",
+  "url_key": "9fe8ae3d6c172057"
+ },
  "lumen labs|robotics hardware engineer simulation engineer": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -14920,6 +15148,12 @@
   "score": null,
   "skip": "title: manager",
   "url_key": "b42acd5456c000dd"
+ },
+ "luxury presence|staff product engineer client marketing us": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: staff product",
+  "url_key": "0d729b6e5059e79a"
  },
  "lyra health|commercial manager europe": {
   "first_seen": "2026-11-26",
@@ -14993,6 +15227,12 @@
   "skip": "title: not a target role",
   "url_key": "944371ce220575ca"
  },
+ "mastra yc 25|ai engineer": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "location: remote outside the US (REMOTE (AMER or EMEA time zones) / Full-time Mastra is the open-source TypeScript framework for building AI agents (agents, workflows, memory, evals, tracing). From the team behind Gatsby, YC-backed, https://github.com/mastra-ai/mastra)",
+  "url_key": "55b7c17004239f0e"
+ },
  "mastra|founding sales": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -15052,6 +15292,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "6cafc549127423f8"
+ },
+ "mercor|general manager ai trainer": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "977784ae02a36c5e"
  },
  "mercor|higher education specialist senior level": {
   "first_seen": "2026-12-01",
@@ -15640,6 +15886,12 @@
   "score": null,
   "skip": "title: manager",
   "url_key": "72785ba7bc8a7b60"
+ },
+ "mongodb|compensation program manager": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "2443423308539485"
  },
  "mongodb|contract technical recruiter": {
   "first_seen": "2026-11-23",
@@ -17405,6 +17657,12 @@
   "skip": "title: manager",
   "url_key": "a70cf9d42652b4af"
  },
+ "newtyn management|senior ai engineer": {
+  "first_seen": "2026-12-01",
+  "score": 61,
+  "skip": null,
+  "url_key": "df7639afadc7c5a4"
+ },
  "nexer group|sap hcm solution architect": {
   "first_seen": "2026-11-24",
   "score": null,
@@ -17831,6 +18089,12 @@
   "skip": "title: head of",
   "url_key": "9e7ab75c4279e9f6"
  },
+ "notion|head of field strategy operations": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: head of",
+  "url_key": "09da74478b59be17"
+ },
  "notion|head of global security assurance": {
   "first_seen": "2026-11-26",
   "score": null,
@@ -17866,6 +18130,12 @@
   "score": null,
   "skip": "title: manager",
   "url_key": "d6ac75d72ae04aed"
+ },
+ "notion|manager commercial solutions consultant": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "1099000139b052a3"
  },
  "notion|manager commercial solutions consultants": {
   "first_seen": "2026-12-01",
@@ -19643,6 +19913,12 @@
   "skip": null,
   "url_key": "e50df697951aad22"
  },
+ "pensa|founding ai ml lead": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "location: San Francisco (U.S. Person Required)",
+  "url_key": "97f833eda35e6656"
+ },
  "perplexity|account executive api": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -21083,11 +21359,23 @@
   "skip": "title: not a target role",
   "url_key": "9dc6a8ab1e22e0e2"
  },
+ "polaron|senior software engineer": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "location: London, UK / HYBRID",
+  "url_key": "2b7bf929d7dd489d"
+ },
  "polymath|founding mts full stack": {
   "first_seen": "2026-11-23",
   "score": null,
   "skip": "location: San Francisco / ONSITE (5 days)",
   "url_key": "246c0e2bb77e102d"
+ },
+ "pond ai|head of engineering": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: head of",
+  "url_key": "05108438052cfd14"
  },
  "posthog|technical csms sre product manager ai research engineer": {
   "first_seen": "2026-11-23",
@@ -21119,6 +21407,12 @@
   "skip": "title: director",
   "url_key": "1476bf550181cfaf"
  },
+ "printful|data analyst": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "48c2a1400a904e43"
+ },
  "proofline|founding staff principal engineer": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -21148,6 +21442,12 @@
   "score": null,
   "skip": "title: designer",
   "url_key": "30c5c4cb6381ca5f"
+ },
+ "qualcomm|engineer": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "77fcba8b75ff1b4f"
  },
  "qualified digital|principal applied ai engineer forward deployed engineer": {
   "first_seen": "2026-11-30",
@@ -21226,6 +21526,12 @@
   "score": 54,
   "skip": null,
   "url_key": "b17bba97a6f24699"
+ },
+ "rackspace|rubrik and cohesity backup engineer iii in": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "c351922204191ddd"
  },
  "radar labs|software engineers": {
   "first_seen": "2026-11-23",
@@ -22841,6 +23147,12 @@
   "skip": "location: remote outside the US (REMOTE (Canada))",
   "url_key": "8ac9846778fd6d3b"
  },
+ "saf group|software developer": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "location: Calgary, AB, Canada / ONSITE",
+  "url_key": "870646bcfccbae3b"
+ },
  "salesforce|forward deployed engineer public sector nonprofit education": {
   "first_seen": "2026-11-30",
   "score": 81,
@@ -23897,6 +24209,12 @@
   "skip": "title: manager",
   "url_key": "63e713bd5123e4eb"
  },
+ "snowflake|senior district manager": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "27a98446f4b2536b"
+ },
  "snowflake|senior solution engineer": {
   "first_seen": "2026-11-30",
   "score": null,
@@ -24515,11 +24833,23 @@
   "skip": "title: not a target role",
   "url_key": "b379b89906429d81"
  },
+ "synteq|junior network administrator sre swe growth generalist sysadmins technical support": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: sre",
+  "url_key": "1ae4d973a1334dfc"
+ },
  "sysco|manager supply chain supplier management": {
   "first_seen": "2026-11-23",
   "score": null,
   "skip": "title: manager",
   "url_key": "02c718e7818c2ba9"
+ },
+ "sysco|national sales analyst": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: sales",
+  "url_key": "6feb130816c415a3"
  },
  "sysco|senior finance manager": {
   "first_seen": "2026-11-24",
@@ -24562,6 +24892,12 @@
   "score": null,
   "skip": "title: designer",
   "url_key": "b45c20d88f85d3a3"
+ },
+ "tasig|founding engineer as an owner": {
+  "first_seen": "2026-12-01",
+  "score": 52,
+  "skip": null,
+  "url_key": "5979b53a526835f4"
  },
  "teachstone|senior product engineer": {
   "first_seen": "2026-11-25",
@@ -24676,6 +25012,12 @@
   "score": 39,
   "skip": null,
   "url_key": "d5cb8fbb499b5de0"
+ },
+ "the lockwood group|senior scientific director oncology": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: director",
+  "url_key": "db4e895501fcf3a5"
  },
  "the nielsen company|pricing monetization strategist manager": {
   "first_seen": "2026-11-30",
@@ -24868,6 +25210,12 @@
   "score": null,
   "skip": "title: devops",
   "url_key": "354d3875f99299f3"
+ },
+ "uponor|territory sales manager central florida": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "c12f406994c4a367"
  },
  "ura|manager technical accounting and equity reporting": {
   "first_seen": "2026-11-23",
@@ -25547,6 +25895,12 @@
   "skip": "title: not a target role",
   "url_key": "f2412bd0a6c1b407"
  },
+ "voltus|staff accountant": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "2a6f4615d2da726b"
+ },
  "voluntas|software engineer": {
   "first_seen": "2026-11-23",
   "score": 36,
@@ -25631,6 +25985,12 @@
   "skip": "location: remote outside the US (Remote (Spain))",
   "url_key": "12e54788ace5973f"
  },
+ "we the flywheel|agentic qa engineer": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: qa",
+  "url_key": "1c92dc119fd48585"
+ },
  "web tpa inc|claims examiner i": {
   "first_seen": "2026-11-24",
   "score": null,
@@ -25666,6 +26026,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "604b8b1e647343be"
+ },
+ "welo data|japanese multimedia content reviewer": {
+  "first_seen": "2026-12-01",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "870d8e8dd47a04d6"
  },
  "welo global|english to belarusian review lead for ui marketing product content": {
   "first_seen": "2026-11-23",
@@ -25732,6 +26098,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "aba8780a81bb748f"
+ },
+ "wirescreen|senior software engineer senior machine learning engineer": {
+  "first_seen": "2026-12-01",
+  "score": 30,
+  "skip": null,
+  "url_key": "dedf87250b61108c"
  },
  "wiser solutions|customer success manager": {
   "first_seen": "2026-11-30",
