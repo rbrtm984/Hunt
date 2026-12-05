@@ -1,6 +1,6 @@
 # Companies whose public job boards the pipeline reads every morning.
 #
-# platform: greenhouse | lever | ashby
+# platform: greenhouse | lever | ashby | smartrecruiters | workable
 # slug:     the board name in the company's careers URL, e.g.
 #             boards.greenhouse.io/<slug>   jobs.lever.co/<slug>   jobs.ashbyhq.com/<slug>
 # enabled:  set false to pause one without deleting it.
@@ -65,8 +65,8 @@ slug = "writer"
 
 [[company]]
 name = "Runway"
-platform = "greenhouse"
-slug = "runwayml"
+platform = "ashby"
+slug = "runway"   # moved off Greenhouse (old board "runwayml" returns 404)
 
 [[company]]
 name = "Abridge"
@@ -125,11 +125,6 @@ platform = "ashby"
 slug = "hex"
 
 [[company]]
-name = "Retool"
-platform = "greenhouse"
-slug = "retool"
-
-[[company]]
 name = "Datadog"
 platform = "greenhouse"
 slug = "datadog"
@@ -186,12 +181,6 @@ slug = "coursera"
 tags = ["edtech"]
 
 [[company]]
-name = "Quizlet"
-platform = "greenhouse"
-slug = "quizlet"
-tags = ["edtech"]
-
-[[company]]
 name = "Newsela"
 platform = "greenhouse"
 slug = "newsela"
@@ -205,6 +194,10 @@ tags = ["edtech", "identity"]
 
 [[company]]
 name = "brightwheel"
-platform = "lever"
-slug = "brightwheel"
+platform = "workable"
+slug = "brightwheel"   # moved off Lever, which returned nothing
 tags = ["edtech"]
+
+# Removed Dec 2026: Retool and Quizlet. Their Greenhouse boards return 404
+# and no other public board API was found. Their roles can still come in
+# through alert emails and the cross-company feeds.

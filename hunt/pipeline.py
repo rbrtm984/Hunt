@@ -33,7 +33,8 @@ class RunResult:
     errors: list[str] = field(default_factory=list)
     unparsed_emails: list[str] = field(default_factory=list)
     sources: dict = field(default_factory=dict)  # per-source health, see health.py
-    problems: list[str] = field(default_factory=list)
+    problems: list[str] = field(default_factory=list)  # new since the last report
+    known_problems: list[str] = field(default_factory=list)  # already reported on an earlier run
     closed: list[Posting] = field(default_factory=list)  # dropped by the liveness check
     liveness: dict = field(default_factory=dict)  # counts by state
     score_errors: list[Posting] = field(default_factory=list)  # scoring failed after retries
@@ -149,9 +150,10 @@ def run(
             _record(res.sources, f"Email: {src}", items)
 
     history = health.load_history(health_path)
-    res.problems = health.assess({k: v for k, v in res.sources.items() if v.get("status") != "not set up"}, history)
+    keyed = health.assess_keyed({k: v for k, v in res.sources.items() if v.get("status") != "not set up"}, history)
     if res.unparsed_emails:
-        res.problems.append(f"Email: {len(res.unparsed_emails)} alert email(s) in a format the script can't read: {', '.join(res.unparsed_emails[:5])}.")
+        keyed.append(("Email|unparsed", f"Email: {len(res.unparsed_emails)} alert email(s) in a format the script can't read: {', '.join(res.unparsed_emails[:5])}."))
+    res.problems, res.known_problems = health.split_new(keyed, history)
 
     seen = SeenStore(seen_path)
     tracked = Tracked(tracked_path)
@@ -205,7 +207,8 @@ def run(
             seen.add(p, today)
         seen.save()
         if health_path:
-            health.save_history(health_path, health.update_history(history, res.sources))
+            history = health.mark_reported(health.update_history(history, res.sources), keyed, today)
+            health.save_history(health_path, history)
     return res
 
 
@@ -241,6 +244,7 @@ def write_outputs(res: RunResult, out_dir: str | Path, top: int, max_rows: int, 
         "errors": res.errors,
         "unparsed_emails": res.unparsed_emails,
         "problems": res.problems,
+        "known_problems": res.known_problems,
         "sources": res.sources,
     }
     (out / "run-log.json").write_text(json.dumps(log, indent=1), encoding="utf-8")
@@ -249,20 +253,22 @@ def write_outputs(res: RunResult, out_dir: str | Path, top: int, max_rows: int, 
 
 def summarize(res: RunResult, top: int) -> str:
     lines = []
+    # Only new problems are listed; ones reported on an earlier run stay quiet.
     if res.problems:
-        lines.append(f"{len(res.problems)} source problem(s):")
+        lines.append(f"{len(res.problems)} new source problem(s):")
         lines += [f"- {x}" for x in res.problems]
         lines.append("")
-    else:
+    elif not res.known_problems:
         ok = sum(1 for s in res.sources.values() if s.get("status") == "ok")
         lines += [f"All {ok} sources worked.", ""]
-    if res.liveness:
-        lines.append(f"Liveness: {len(res.closed)} closed posting(s) dropped before scoring; "
-                     f"{res.liveness.get('unknown', 0)} page(s) wouldn't load and were kept.")
+    # Pages that wouldn't load are kept quietly: many employer sites are
+    # blocked in the cloud environment, and that isn't a problem.
+    if res.closed:
+        lines.append(f"{len(res.closed)} closed posting(s) dropped before scoring.")
     if res.score_errors:
         lines.append(f"{len(res.score_errors)} posting(s) couldn't be scored (left out, not counted as 0): "
                      + "; ".join(f"{p.company}, {p.title}" for p in res.score_errors[:5]) + ".")
-    if res.liveness or res.score_errors:
+    if res.closed or res.score_errors:
         lines.append("")
     lines += [f"Top {min(top, len(res.kept))} new roles today ({len(res.kept)} passed your skip rules)", ""]
     for i, p in enumerate(res.kept[:top], 1):

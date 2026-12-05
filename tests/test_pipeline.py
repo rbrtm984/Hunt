@@ -261,7 +261,7 @@ def test_health_flags_errors_shape_and_quiet_sources(tmp_path):
     assert "Ashby: Gamma: returned nothing, but usually has about 4" in text
     assert "adzuna" not in text  # no key is "not set up", not a problem
     assert res.sources["Feed: hn"]["status"] == "ok"
-    assert pipeline.summarize(res, 5).startswith("3 source problem(s):")
+    assert pipeline.summarize(res, 5).startswith("3 new source problem(s):")
     hist = json.loads(hp.read_text())
     assert hist["Ashby: Gamma"] == [4, 5, 3, 0] and "Lever: Beta" not in hist
 
@@ -427,3 +427,36 @@ def test_company_skip_list():
     assert first_skip_reason(p, cfg, profile) == "on your companies-to-skip list: Palantir Technologies"
     p.company = "Palantiri Labs"  # whole words only
     assert not first_skip_reason(p, cfg, profile).startswith("on your companies-to-skip list")
+
+
+def test_problems_are_reported_once(tmp_path):
+    from hunt import health
+
+    state = {"lever": True}
+
+    def flaky(url, body=None):
+        if "lever" in url and state["lever"]:
+            raise pipeline.FetchError("HTTP 404 for x")
+        return fake_fetcher(url)
+
+    hp = tmp_path / "health.json"
+
+    def go(day):
+        return pipeline.run(companies=COMPANIES, cfg=CFG, profile=PROFILE, fetcher=flaky,
+                            health_path=str(hp), record_seen=True, today=day,
+                            seen_path=str(tmp_path / "seen.json"))
+
+    first = go("2026-12-01")
+    assert any("Lever: Beta: board not found" in p for p in first.problems)
+    second = go("2026-12-02")  # same broken board: quiet now
+    assert second.problems == [] and any("Lever: Beta" in p for p in second.known_problems)
+    summary = pipeline.summarize(second, 5)
+    assert "problem" not in summary and "All" not in summary.splitlines()[0]
+    assert json.loads(hp.read_text())[health.REPORTED] == {"Lever: Beta|404": "2026-12-01"}
+    state["lever"] = False
+    third = go("2026-12-03")  # fixed: forgotten
+    assert third.problems == [] and third.known_problems == []
+    assert json.loads(hp.read_text())[health.REPORTED] == {}
+    state["lever"] = True
+    fourth = go("2026-12-04")  # broke again: reported again
+    assert any("Lever: Beta: board not found" in p for p in fourth.problems)
