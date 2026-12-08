@@ -1595,6 +1595,12 @@
   "skip": "title: devops",
   "url_key": "e38c8a2dda4270f2"
  },
+ "anthropic|dh technical solutions specialist data operations": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "b083d01d17f85597"
+ },
  "anthropic|digital campaigns policy advocacy": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -1672,6 +1678,12 @@
   "score": null,
   "skip": "title: hardware",
   "url_key": "160f93b1127d083a"
+ },
+ "anthropic|emea tax compliance lead": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "f5cd7494c3e61a39"
  },
  "anthropic|energy supply lead power supply and ppa": {
   "first_seen": "2026-11-23",
@@ -2501,6 +2513,12 @@
   "skip": "title: manager",
   "url_key": "10ecd45dbb19b2a2"
  },
+ "anthropic|manager compute infrastructure procurement operations equipment lease administration": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "43f8452ca869ccde"
+ },
  "anthropic|manager corporate network engineering": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -2968,6 +2986,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "b9cb02c078ee3ac6"
+ },
+ "anthropic|product designer": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: designer",
+  "url_key": "eb91cdba2348c565"
  },
  "anthropic|product designer design systems": {
   "first_seen": "2026-11-23",
@@ -6029,6 +6053,12 @@
   "skip": null,
   "url_key": "d641adbf70dea75a"
  },
+ "busright|implementation specialist": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "27a927ae8e6907f1"
+ },
  "bybit|compliance officer mlro": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -6610,6 +6640,12 @@
   "score": 40,
   "skip": null,
   "url_key": "7f9546967bf75e58"
+ },
+ "clarium|client executive": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "9ef2f9a2c0b9a2b8"
  },
  "classic com|software engineering roles": {
   "first_seen": "2026-12-03",
@@ -8225,6 +8261,12 @@
   "skip": "title: manager",
   "url_key": "df22b59b4fad6695"
  },
+ "coralogix|enterprise account executive": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: account exec",
+  "url_key": "74bb5754ae0d4a1d"
+ },
  "coreweave|senior data platform engineer weights biases": {
   "first_seen": "2026-11-24",
   "score": null,
@@ -8374,6 +8416,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "66080ca310a72a45"
+ },
+ "coursera|it integration engineer": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "b4c7bc8b92c77a84"
  },
  "coursera|it service desk manager": {
   "first_seen": "2026-11-23",
@@ -8945,6 +8993,12 @@
   "skip": "title: not a target role",
   "url_key": "e22c5d29ad5b06da"
  },
+ "datadog|customer success associate france": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "b3dc088d6ece7ea9"
+ },
  "datadog|customer success associate latam": {
   "first_seen": "2026-12-01",
   "score": null,
@@ -9028,6 +9082,12 @@
   "score": null,
   "skip": "title: director",
   "url_key": "a8f6909df74c3204"
+ },
+ "datadog|director enterprise security sales": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: director",
+  "url_key": "90df02aa176fb274"
  },
  "datadog|director key accounts": {
   "first_seen": "2026-11-23",
@@ -9142,6 +9202,12 @@
   "score": null,
   "skip": "title: sales",
   "url_key": "474d0acfac4909d0"
+ },
+ "datadog|enterprise sales engineer benelux": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: sales",
+  "url_key": "fd6ff3a66eb92111"
  },
  "datadog|enterprise sales engineer germany": {
   "first_seen": "2026-11-26",
@@ -9767,6 +9833,12 @@
   "skip": "title: manager",
   "url_key": "2051e202c60242ad"
  },
+ "datadog|regional manager sales engineering major accounts": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "d52864e8b56ed45b"
+ },
  "datadog|regional manager sales engineering public sector": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -9826,6 +9898,12 @@
   "score": null,
   "skip": "title: sales",
   "url_key": "0fd817369ba617f8"
+ },
+ "datadog|sales engineer 2": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: sales",
+  "url_key": "cde4585261e97ee7"
  },
  "datadog|sales engineer 2 denver": {
   "first_seen": "2026-11-23",
@@ -10312,6 +10390,12 @@
   "score": null,
   "skip": "title: staff software",
   "url_key": "23378f2ceca3d426"
+ },
+ "datadog|staff software engineer sre": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: staff software",
+  "url_key": "0b0ff89aa63262df"
  },
  "datadog|staff software engineer transactional storage": {
   "first_seen": "2026-12-03",
@@ -12466,6 +12550,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "e486f847d28f3c89"
+ },
+ "elevenlabs|production manager": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "c52599fd07d0d54a"
  },
  "elevenlabs|public sector partnerships australia": {
   "first_seen": "2026-12-01",
@@ -16391,6 +16481,12 @@
   "skip": "title: not a target role",
   "url_key": "ff3cd38beb6795bc"
  },
+ "honeycoin|legal compliance associate francophone markets": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "091ae0ee67ea3bb2"
+ },
  "honeycomb io|senior software engineer ii agentic intelligence": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -16924,6 +17020,12 @@
   "score": null,
   "skip": "title: principal",
   "url_key": "fe700fde62cfb971"
+ },
+ "kastech software solutions group|ellucian banner managed services project manager": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "dfd175e65c1a110a"
  },
  "keeper security|msp account executive anz": {
   "first_seen": "2026-12-03",
@@ -19055,6 +19157,12 @@
   "skip": "title: manager",
   "url_key": "2c3cc57a7480e719"
  },
+ "mongodb|director analytics": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: director",
+  "url_key": "b32f046ca2c43aed"
+ },
  "mongodb|director brand marketing": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -19679,6 +19787,12 @@
   "skip": "title: data scientist",
   "url_key": "1f49bcb63e64add4"
  },
+ "mongodb|senior director analytics": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: director",
+  "url_key": "c978348a48228375"
+ },
  "mongodb|senior director product analytics": {
   "first_seen": "2026-12-04",
   "score": null,
@@ -20230,6 +20344,12 @@
   "score": null,
   "skip": "title: manager",
   "url_key": "252d7f4cc74798df"
+ },
+ "mongodb|senior tax analyst": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "8b4094b5f5578504"
  },
  "mongodb|senior technical account manager": {
   "first_seen": "2026-11-23",
@@ -20819,6 +20939,12 @@
   "skip": "title: site reliability",
   "url_key": "15f873e10db033a4"
  },
+ "necsws|early years product specialist": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "b554a327f4d8a2ed"
+ },
  "neo4j|consulting engineer": {
   "first_seen": "2026-12-07",
   "score": null,
@@ -21232,6 +21358,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "78f851b35d87931c"
+ },
+ "notion|central sales strategy operations lead": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: sales",
+  "url_key": "4b8995b382b8d77d"
  },
  "notion|chief of staff sales": {
   "first_seen": "2026-11-23",
@@ -24839,6 +24971,12 @@
   "skip": "title: manager",
   "url_key": "aa38a6b1fd870482"
  },
+ "plaid|software engineer": {
+  "first_seen": "2026-12-08",
+  "score": 40,
+  "skip": null,
+  "url_key": "6193b555f01256e9"
+ },
  "plaid|software engineer backend": {
   "first_seen": "2026-11-23",
   "score": 44,
@@ -26644,6 +26782,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "a677d3eb01713040"
+ },
+ "recruitpro|spine 2d animator for real money slot games provider": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "be8ae34eed737018"
  },
  "red hat|principal specialist solution architect app platform": {
   "first_seen": "2026-11-24",
@@ -28499,6 +28643,12 @@
   "skip": "title: account exec",
   "url_key": "9e1d6418f980c52d"
  },
+ "snowflake|ai incubation platform specialist": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "3a127d2007cbc264"
+ },
  "snowflake|associate external resource management": {
   "first_seen": "2026-11-30",
   "score": null,
@@ -30101,11 +30251,113 @@
   "skip": "title: not a target role",
   "url_key": "49b696d2180283fd"
  },
+ "veeva systems|account partner": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "8b653aa47049a4ee"
+ },
+ "veeva systems|account partner commercial": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "f85384d181fdf24c"
+ },
+ "veeva systems|account partner cro": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "74fd440dc2914c33"
+ },
+ "veeva systems|account partner data cloud": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "2d4853241051eeab"
+ },
+ "veeva systems|account partner marketing analytics": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "d2639b9d299e564e"
+ },
+ "veeva systems|account partner quality biotech": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "d56814775afc0f6e"
+ },
+ "veeva systems|account partner r d": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "7268280c103cb7b6"
+ },
  "veeva systems|associate director of field marketing quality cloud europe": {
   "first_seen": "2026-11-26",
   "score": null,
   "skip": "title: director",
   "url_key": "de2550ac60ef7d76"
+ },
+ "veeva systems|associate field marketing manager manager": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "57175b03b087d295"
+ },
+ "veeva systems|associate manager field marketing": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "3e40ff997813fab8"
+ },
+ "veeva systems|associate quality engineer": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "4bed92c801c85f18"
+ },
+ "veeva systems|business consultant global analytics": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "131de896f453028a"
+ },
+ "veeva systems|business consultant global medical business consulting": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "ebe5e592426f241d"
+ },
+ "veeva systems|business consultant medical content": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "c2ac5bf1da9e0e62"
+ },
+ "veeva systems|business consultant patient analytics": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "7f1b82fe047ffe96"
+ },
+ "veeva systems|business consultant r d": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "ca172ad4670a7733"
+ },
+ "veeva systems|business systems analyst it finance": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "a6359b1b288ede19"
+ },
+ "veeva systems|commercial services crm manager": {
+  "first_seen": "2026-12-08",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "54f627a3506a1097"
  },
  "veeva systems|consultant people science": {
   "first_seen": "2026-11-27",
