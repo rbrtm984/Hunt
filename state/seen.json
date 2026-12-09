@@ -11,6 +11,12 @@
   "skip": "title: gtm engineer",
   "url_key": "ce55d0cd6e4c91cf"
  },
+ "2k|graphics engineer nba 2k": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "0261311b87b89fb7"
+ },
  "3ive|senior staff software engineer": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -4907,6 +4913,12 @@
   "skip": "title: principal",
   "url_key": "445f7de5633fc678"
  },
+ "anthropic|treasury commodities risk management": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "c3092ce3d09716f9"
+ },
  "anthropic|treasury fx risk management": {
   "first_seen": "2026-12-02",
   "score": null,
@@ -5236,6 +5248,12 @@
   "score": null,
   "skip": "title: director",
   "url_key": "3d7bd6025727b0d3"
+ },
+ "bad marketing|account manager local lead generation": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "30b4d687079cf645"
  },
  "bank street college of education|online adjunct instructor for educ 829cr therapeutic play techniques for child": {
   "first_seen": "2026-11-23",
@@ -5950,6 +5968,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "10e6abc8e1c5ac0a"
+ },
+ "belden inc|sap project analyst test management cutover planning ca": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "85779eae75d3345d"
  },
  "benzinga|product manager backend systems": {
   "first_seen": "2026-11-23",
@@ -8093,6 +8117,12 @@
   "skip": "title: staff software",
   "url_key": "f77e9e86e90eb57d"
  },
+ "cohere|senior technical program manager gpu infrastructure capacity management": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "00c591d97c8099fb"
+ },
  "cohere|software engineer data infrastructure": {
   "first_seen": "2026-11-23",
   "score": 50,
@@ -8585,6 +8615,12 @@
   "skip": "title: not a target role",
   "url_key": "c69c9fae896fce34"
  },
+ "coursera|german speaking account director": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: director",
+  "url_key": "5a422d8bcda1e486"
+ },
  "coursera|global industry leader public sector": {
   "first_seen": "2026-11-25",
   "score": null,
@@ -8998,6 +9034,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "623e27df82ea06b6"
+ },
+ "dacodes|especialista de integraci n tecnol gica m xico only": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: java",
+  "url_key": "9c8857526f3850c5"
  },
  "databricks|applied ai architect": {
   "first_seen": "2026-12-01",
@@ -11393,6 +11435,12 @@
   "skip": null,
   "url_key": "9bbafb932114ef77"
  },
+ "deephealth|senior sales analyst": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: sales",
+  "url_key": "293093b2df822a3d"
+ },
  "defense technology institute|perception engineer counter drone systems": {
   "first_seen": "2026-12-09",
   "score": null,
@@ -11555,6 +11603,12 @@
   "skip": "title: vice president",
   "url_key": "6d4c7820f49d40d1"
  },
+ "doximity|senior software engineer": {
+  "first_seen": "2026-12-09",
+  "score": 37,
+  "skip": null,
+  "url_key": "4f2169d4527f34a5"
+ },
  "doximity|senior software engineer data": {
   "first_seen": "2026-11-23",
   "score": 40,
@@ -11566,6 +11620,18 @@
   "score": 54,
   "skip": null,
   "url_key": "2aeef9ee3a1f11ed"
+ },
+ "dragonfly tech inc|head of product": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: head of",
+  "url_key": "8ffa5134cb2cc05d"
+ },
+ "drew university|banner functional analyst student accounts": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "416aa95b504de887"
  },
  "drips|senior manager marketing communications": {
   "first_seen": "2026-12-03",
@@ -12017,6 +12083,12 @@
   "skip": "title: intern",
   "url_key": "8f2c9ec3a7b8cd27"
  },
+ "duolingo|telugu localization translator": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "1a5e32666bd37734"
+ },
  "duolingo|vp of learning design": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -12040,6 +12112,12 @@
   "score": null,
   "skip": "title: staff engineer",
   "url_key": "2fab60a5e6abfa44"
+ },
+ "dv trading|portfolio manager": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "80df8f774587098b"
  },
  "dwyer instruments llc|applied ai intern spring 2027 start": {
   "first_seen": "2026-12-01",
@@ -13409,6 +13487,12 @@
   "skip": "title: mobile",
   "url_key": "a587d27d07d900f6"
  },
+ "fin|senior backend software engineer": {
+  "first_seen": "2026-12-09",
+  "score": 48,
+  "skip": null,
+  "url_key": "170dc4f5f41d1a23"
+ },
  "firemon|technical account manager": {
   "first_seen": "2026-12-03",
   "score": null,
@@ -13493,6 +13577,12 @@
   "skip": "location: remote outside the US (Waterloo, ON / REMOTE (Canada))",
   "url_key": "b3fc4e10ec35d52f"
  },
+ "fortive|sales director": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: director",
+  "url_key": "cc644e0768d77bcf"
+ },
  "fortune brands|cyber security manager": {
   "first_seen": "2026-12-01",
   "score": null,
@@ -13516,6 +13606,12 @@
   "score": null,
   "skip": "title: staff software",
   "url_key": "4047f152c6fae872"
+ },
+ "freenome|strategic account executive": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: account exec",
+  "url_key": "5ad4b3a48dc985b1"
  },
  "freestar|senior software engineer javascript ad tech experience required": {
   "first_seen": "2026-12-07",
@@ -16739,6 +16835,12 @@
   "skip": null,
   "url_key": "805e5a0ce8577376"
  },
+ "hillside assets limited|entry level market specialist full training provide": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "980c58ac92096cb4"
+ },
  "hims 038 hers|director engineering care": {
   "first_seen": "2026-11-30",
   "score": null,
@@ -17837,6 +17939,12 @@
   "skip": "title: not a target role",
   "url_key": "c8c3142454df4db1"
  },
+ "langchain|javascript engineer": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "352f521af76d0db1"
+ },
  "langchain|monetization operations systems lead": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -18664,6 +18772,12 @@
   "score": null,
   "skip": "title: android",
   "url_key": "5ee15d217bf5a813"
+ },
+ "medvidi|general manager weight loss": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "d5f26f8b6ddd7a47"
  },
  "melotech|ai ml engineer": {
   "first_seen": "2026-12-07",
@@ -19816,6 +19930,12 @@
   "score": null,
   "skip": "title: account exec",
   "url_key": "79d82868b0febc02"
+ },
+ "mongodb|inside sales account executive": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: sales",
+  "url_key": "ea79b336894feb83"
  },
  "mongodb|it support specialist 2": {
   "first_seen": "2026-11-23",
@@ -21263,6 +21383,12 @@
   "skip": "title: not a target role",
   "url_key": "98830e21e48e1bf2"
  },
+ "mrbeast|senior manager procurement": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "97110d4aab04b1db"
+ },
  "mshs pacific power group|project manager defense government": {
   "first_seen": "2026-12-02",
   "score": null,
@@ -21292,6 +21418,18 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "73a6c041a364febd"
+ },
+ "mygermanuniversity|sales manager hochschulmarketing beratung": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "41e16135a94b5f68"
+ },
+ "myriad360|field marketing manager detroit": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "6c76896902bd9751"
  },
  "mythic|compiler engineer machine learning compiler": {
   "first_seen": "2026-11-25",
@@ -21406,6 +21544,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "85bd622cbba24bdc"
+ },
+ "nebius|helpdesk technician tier 1": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "e2156ee061dace97"
  },
  "nebius|senior site reliability engineer": {
   "first_seen": "2026-12-02",
@@ -21904,6 +22048,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "c86be3cacbaa4a59"
+ },
+ "notion|data scientist growth marketing": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: data scientist",
+  "url_key": "e875f327a3f17ae3"
  },
  "notion|design engineer notion com": {
   "first_seen": "2026-11-24",
@@ -24005,6 +24155,12 @@
   "skip": "title: not a target role",
   "url_key": "9d3af55bd2532a21"
  },
+ "palantir|workplace operations lead": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "3145a631b5e4d850"
+ },
  "palantir|year at palantir forward deployed software engineer internship commercial": {
   "first_seen": "2026-11-23",
   "score": null,
@@ -24130,6 +24286,12 @@
   "score": null,
   "skip": "title: architect",
   "url_key": "2a1cf073bbb34591"
+ },
+ "penn interactive|senior full stack engineer client platform": {
+  "first_seen": "2026-12-09",
+  "score": 51,
+  "skip": null,
+  "url_key": "40ec00997aa91642"
  },
  "pensa|founding ai ml lead": {
   "first_seen": "2026-12-01",
@@ -24808,6 +24970,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "cf0c25d6be17e640"
+ },
+ "pitch black creative|fx artist": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "722e12ea42df32d4"
  },
  "plaid|account executive banking and wealth territory accounts": {
   "first_seen": "2026-11-23",
@@ -27839,6 +28007,12 @@
   "skip": "title: sales",
   "url_key": "87aa9d277c8f67e3"
  },
+ "ro|associate director of clinical product strategy": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: director",
+  "url_key": "f4d9113ab47148b7"
+ },
  "rtn mental health solutions ltd|clinical lead psychiatrist": {
   "first_seen": "2026-11-26",
   "score": null,
@@ -29477,6 +29651,12 @@
   "skip": "title: not a target role",
   "url_key": "406f59ea44afcd72"
  },
+ "stewart|senior title examiner": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "9b7c72cba027df1c"
+ },
  "storyblok|senior global partner specialist usa": {
   "first_seen": "2026-11-25",
   "score": null,
@@ -29530,6 +29710,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "e9d0ce8e81d9f750"
+ },
+ "study com|healthcare informatics college lesson editor": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "beb03ac10e3db8cb"
  },
  "subimage|founding engineer": {
   "first_seen": "2026-11-23",
@@ -30041,6 +30227,12 @@
   "skip": "title: not a target role",
   "url_key": "b379b89906429d81"
  },
+ "sutherland|operational data coordinator medical coding": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "5b478d0d349a9ce9"
+ },
  "suvoda|contractor global study coordinator": {
   "first_seen": "2026-12-07",
   "score": null,
@@ -30365,6 +30557,12 @@
   "skip": "title: manager",
   "url_key": "752ac5cb65109fee"
  },
+ "the princeton review|ap tutor psychology": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "1edd2e04e2351044"
+ },
  "the smyth group|senior fullstack software engineer": {
   "first_seen": "2026-12-02",
   "score": null,
@@ -30436,6 +30634,12 @@
   "score": null,
   "skip": "title: principal",
   "url_key": "2560155469e85e54"
+ },
+ "transperfect|player experience coordinator": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: not a target role",
+  "url_key": "54c8921f236bda5d"
  },
  "transperfect|snowbell smartphone shopping experience survey south korea": {
   "first_seen": "2026-12-07",
@@ -30658,6 +30862,12 @@
   "score": null,
   "skip": "title: not a target role",
   "url_key": "4c2b2e41c666fcdf"
+ },
+ "turquoise|senior application security engineer senior design engineer": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: security engineer",
+  "url_key": "4d920bdbfc05c330"
  },
  "twilio|architect": {
   "first_seen": "2026-11-23",
@@ -32099,6 +32309,12 @@
   "skip": "title: director",
   "url_key": "bac3072f31464121"
  },
+ "wpromote|paid search manager": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: manager",
+  "url_key": "45ccea1e3b6db6b2"
+ },
  "wpromote|senior security engineer": {
   "first_seen": "2026-12-01",
   "score": null,
@@ -32339,6 +32555,12 @@
   "skip": "title: not a target role",
   "url_key": "292aa43ea333f39a"
  },
+ "xprize foundation|prize director future vision xprize": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "title: director",
+  "url_key": "1240dfcbd00bd1fa"
+ },
  "yes llc|interested in freelancing for yes send us your resume": {
   "first_seen": "2026-11-25",
   "score": null,
@@ -32380,6 +32602,12 @@
   "score": null,
   "skip": "title: site reliability",
   "url_key": "a1234a8fd3282b09"
+ },
+ "zencoder|senior full stack engineer": {
+  "first_seen": "2026-12-09",
+  "score": null,
+  "skip": "location: remote outside the US (Remote (Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, \u00c5land Islands))",
+  "url_key": "0d3b7d4bdd241b78"
  },
  "zillow group|senior product designer home details page": {
   "first_seen": "2026-11-26",
