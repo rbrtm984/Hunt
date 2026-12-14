@@ -64,11 +64,6 @@ platform = "ashby"
 slug = "writer"
 
 [[company]]
-name = "Runway"
-platform = "ashby"
-slug = "runway"   # moved off Greenhouse (old board "runwayml" returns 404)
-
-[[company]]
 name = "Abridge"
 platform = "ashby"
 slug = "abridge"
@@ -198,6 +193,7 @@ platform = "workable"
 slug = "brightwheel"   # moved off Lever, which returned nothing
 tags = ["edtech"]
 
-# Removed Dec 2026: Retool and Quizlet. Their Greenhouse boards return 404
-# and no other public board API was found. Their roles can still come in
-# through alert emails and the cross-company feeds.
+# Removed Dec 2026: Retool, Quizlet and Runway. Their Greenhouse boards return
+# 404 and no other public board API was found (the Ashby board named "runway"
+# is a different company). Their roles can still come in through alert
+# emails and the cross-company feeds.
