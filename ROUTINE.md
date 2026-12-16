@@ -46,7 +46,7 @@ git show origin/hunt-state:state/health.json > state/health.json 2>/dev/null || 
 Search Gmail (don't limit to the inbox: a tidy routine archives job alerts):
 
 ```
-newer_than:2d (from:workatastartup@ycombinator.com OR from:linkedin.com OR from:indeed.com OR from:dice.com OR from:builtin.com OR from:wellfound.com OR from:otta.com OR from:welcometothejungle.com OR from:hiring.cafe OR from:glassdoor.com OR from:ziprecruiter.com) -subject:(application OR "your application")
+newer_than:2d (from:workatastartup@ycombinator.com OR from:jobs-noreply@linkedin.com OR from:jobalerts-noreply@linkedin.com OR from:indeed.com OR from:dice.com OR from:builtin.com OR from:wellfound.com OR from:otta.com OR from:welcometothejungle.com OR from:hiring.cafe OR from:glassdoor.com OR from:ziprecruiter.com) -subject:(application OR "your application")
 ```
 
 For each thread, `get_thread` and save each message's `plaintextBody` to
@@ -95,8 +95,10 @@ report; ones already reported are under `known_problems`. Every entry in
 `problems` goes at the top of the final message, word for word. Never mention
 `known_problems` in the message. Neither stops the run.
 
-Don't treat it as a problem when step 2 finds no alert emails: Rob hasn't set
-up job alerts yet, so an empty search is expected.
+Don't treat it as a problem when step 2 finds no alert emails. Rob's LinkedIn
+alerts (daily, set up Dec 16, 2026) come from jobs-noreply@linkedin.com or
+jobalerts-noreply@linkedin.com; other boards have no alerts yet. Only those two
+LinkedIn senders are job mail: LinkedIn Learning and other LinkedIn mail are not.
 
 ## 5. Review the top of the list
 
